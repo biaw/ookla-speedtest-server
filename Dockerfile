@@ -5,7 +5,7 @@ WORKDIR /tmp
 RUN curl -O http://install.speedtest.net/ooklaserver/ooklaserver.sh
 
 
-FROM frolvlad/alpine-glibc@sha256:9426ac50f45d895c00accfa2a8aca686749783061ae2075f99de1bc01b521d0b AS runner
+FROM frolvlad/alpine-glibc@sha256:7b611ed24f54752b5808541cea65d50dc14dba108d7a780cda1d5edcc13f69e9 AS runner
 
 WORKDIR /opt/ookla
 COPY --from=downloader /tmp/ooklaserver.sh .
